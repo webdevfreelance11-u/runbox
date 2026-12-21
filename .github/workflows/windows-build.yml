@@ -12,10 +12,6 @@ jobs:
     runs-on: windows-latest
 
     steps:
-      - name: Cancel in-progress runs
-        uses: sty cancel-in-progress@v5
-        if: github.event_name == 'push'
-
       - name: Checkout repository
         uses: actions/checkout@v4
 
