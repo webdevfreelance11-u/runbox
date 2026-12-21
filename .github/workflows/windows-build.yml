@@ -7,8 +7,6 @@ on:
     branches: [main]
   workflow_dispatch:
 
-
-
 jobs:
   build-windows:
     runs-on: windows-latest
@@ -49,16 +47,3 @@ jobs:
             dist/RunBox/_internal/
             runbox-setup.exe
           retention-days: 30
-
-      - name: Publish release (optional)
-        if: github.ref == 'refs/heads/main'
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: windows-build-${{ github.run_number }}
-          name: RunBox Windows Build ${{ github.run_number }}
-          files: |
-            dist/RunBox/RunBox.exe
-            runbox-setup.exe
-          generate_release_notes: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
