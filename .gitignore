@@ -1,0 +1,16 @@
+# Build and distribution directories
+build/
+dist/
+*.exe
+*.setup
+*.msi
+
+# Python
+__pycache__/
+*.pyc
+*.pyw
+.env
+
+# IDE
+.vscode/
+.idea/

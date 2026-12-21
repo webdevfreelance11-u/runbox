@@ -1,0 +1,25 @@
+# RunBox requirements
+# UI toolkit
+PySide6
+
+# Web engine and networking
+PySide6-WebEngine
+
+# Process management
+subprocess
+
+# Configuration
+python-dotenv
+
+# Live reload
+watchdog
+
+# Database
+PyMySQL
+
+# Portable Git
+dulwich
+
+# Build/installer
+pyinstaller
+inno-setup

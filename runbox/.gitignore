@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.venv/
+.env
+
+# Installer build artifacts
+dist/
+build/
+*.exe
+*.msi
+
+# Installer script
+build_installer.py.dist
